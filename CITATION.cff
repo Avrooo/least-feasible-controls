@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code for: Structural Characterization of Least Feasible Controls in State-Constrained Positive Bilinear Systems"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+authors:
+  - family-names: Avro
+    given-names: Sakib Shahrear
+    affiliation: The University of Texas at El Paso
+abstract: >-
+  Python scripts that reproduce the figures and the numerical table of the paper,
+  check three identities used in the proofs by computer algebra, and compute an
+  example in which the minimum of two feasible controls is infeasible.
+keywords:
+  - optimal control
+  - state constraints
+  - bilinear control
+  - positive systems
+  - least element
+  - reproducibility
